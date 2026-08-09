@@ -50,7 +50,11 @@ nav ul{
     padding:15px;
     display:flex;
     justify-content:center;
-    list-style:none;
+    list-style: none
+    
+    
+    
+    ;
     gap:40px;
 }
 
@@ -188,6 +192,21 @@ footer{
     background:#222;
     color:white;
     text-align:center;
-    padding:20px;
+    padding:10px;
     margin-top:50px;
+}
+#contact{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+#contact a{
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+#contact a:hover{
+    color: gold;
 }
